@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="100%" role="img" aria-label="Technical Ecosystem">
+  
+    <g transform="translate(0, 0)">
+      <rect x="0.5" y="0.5" width="277" height="219" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1F2328">Frontend &amp; Visualization</text>
+      <text x="261" y="27" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#0969DA" text-anchor="end">UI</text>
+      <line x1="16" y1="40" x2="261" y2="40" stroke="#E5E9F0" stroke-width="1"/>
+      
+      <g transform="translate(14, 58)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#0969DA"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">React.js · Next.js</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Components</text>
+      </g>
+      <g transform="translate(14, 85)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#0969DA"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Redux · RTK Query</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">State &amp; Cache</text>
+      </g>
+      <g transform="translate(14, 112)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#0969DA"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">TypeScript · ES6+</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Typed Logic</text>
+      </g>
+      <g transform="translate(14, 139)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#0969DA"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Tailwind · AntD · MUI</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">UI Systems</text>
+      </g>
+      <g transform="translate(14, 166)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#0969DA"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">D3.js · Recharts</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Live Charts</text>
+      </g>
+      <g transform="translate(14, 193)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#0969DA"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">HTML5 · CSS3 · WCAG</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">A11y &amp; Layout</text>
+      </g>
+    </g>
+
+    <g transform="translate(291, 0)">
+      <rect x="0.5" y="0.5" width="277" height="219" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1F2328">Backend &amp; Real-Time</text>
+      <text x="261" y="27" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#1A7F37" text-anchor="end">API</text>
+      <line x1="16" y1="40" x2="261" y2="40" stroke="#E5E9F0" stroke-width="1"/>
+      
+      <g transform="translate(14, 58)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#1A7F37"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Node.js · Express.js</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Services</text>
+      </g>
+      <g transform="translate(14, 85)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#1A7F37"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">REST APIs · Axios</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Contracts</text>
+      </g>
+      <g transform="translate(14, 112)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#1A7F37"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Socket.io · WebSockets</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Real-Time</text>
+      </g>
+      <g transform="translate(14, 139)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#1A7F37"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">JWT · RBAC Auth</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Security</text>
+      </g>
+      <g transform="translate(14, 166)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#1A7F37"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">OOP · Patterns</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Clean Code</text>
+      </g>
+      <g transform="translate(14, 193)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#1A7F37"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Unit Testing</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Reliability</text>
+      </g>
+    </g>
+
+    <g transform="translate(582, 0)">
+      <rect x="0.5" y="0.5" width="277" height="219" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1F2328">AI, Databases &amp; Tooling</text>
+      <text x="261" y="27" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#B45309" text-anchor="end">DATA</text>
+      <line x1="16" y1="40" x2="261" y2="40" stroke="#E5E9F0" stroke-width="1"/>
+      
+      <g transform="translate(14, 58)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#B45309"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Google Gemini API</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">LLM Apps</text>
+      </g>
+      <g transform="translate(14, 85)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#B45309"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">RAG · Embeddings</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Retrieval</text>
+      </g>
+      <g transform="translate(14, 112)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#B45309"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">MongoDB · Mongoose</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Vector &amp; Docs</text>
+      </g>
+      <g transform="translate(14, 139)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#B45309"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">PostgreSQL · MySQL</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">SQL Data</text>
+      </g>
+      <g transform="translate(14, 166)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="#FFFFFF"/>
+        <circle cx="8" cy="0" r="2.2" fill="#B45309"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Vite · Webpack · Git</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Build &amp; VCS</text>
+      </g>
+      <g transform="translate(14, 193)">
+        <rect x="0" y="-11" width="250" height="22" rx="5" fill="transparent"/>
+        <circle cx="8" cy="0" r="2.2" fill="#B45309"/>
+        <text x="17" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#1F2328">Chrome DevTools</text>
+        <text x="242" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#57606A" text-anchor="end">Perf Tuning</text>
+      </g>
+    </g>
+</svg>
