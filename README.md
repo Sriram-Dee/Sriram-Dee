@@ -37,37 +37,11 @@ I build fast, maintainable **React** interfaces and **MERN** web applications �
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Sriram-Dee/RAG_System">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-rag-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-rag-light.svg" />
-      <img alt="RAG_System — AI Document Q&A Pipeline" src="./assets/proj-rag-dark.svg" width="404" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/Sriram-Dee/HappiQuick">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-happiquick-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-happiquick-light.svg" />
-      <img alt="HappiQuick — Real-Time Venue Booking Platform" src="./assets/proj-happiquick-dark.svg" width="404" />
-    </picture>
-  </a>
-  <br/>
-  <a href="https://github.com/Sriram-Dee/Happiffie">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-happiffie-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-happiffie-light.svg" />
-      <img alt="Happiffie — AI Event Vendor Matching Engine" src="./assets/proj-happiffie-dark.svg" width="404" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://updated-portfolio-nine-self.vercel.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-portfolio-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-portfolio-light.svg" />
-      <img alt="Updated_Portfolio — Interactive Developer Portfolio" src="./assets/proj-portfolio-dark.svg" width="404" />
-    </picture>
-  </a>
+  <a href="https://github.com/Sriram-Dee/RAG_System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-rag-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/proj-rag-light.svg" /><img alt="RAG_System — AI Document Q&A Pipeline" src="./assets/proj-rag-dark.svg" width="402" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Sriram-Dee/HappiQuick"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-happiquick-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/proj-happiquick-light.svg" /><img alt="HappiQuick — Real-Time Venue Booking Platform" src="./assets/proj-happiquick-dark.svg" width="402" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sriram-Dee/Happiffie"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-happiffie-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/proj-happiffie-light.svg" /><img alt="Happiffie — AI Event Vendor Matching Engine" src="./assets/proj-happiffie-dark.svg" width="402" /></picture></a>&nbsp;&nbsp;<a href="https://updated-portfolio-nine-self.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/proj-portfolio-light.svg" /><img alt="Updated_Portfolio — Interactive Developer Portfolio" src="./assets/proj-portfolio-dark.svg" width="402" /></picture></a>
 </p>
 
 <p align="center">
@@ -77,17 +51,5 @@ I build fast, maintainable **React** interfaces and **MERN** web applications �
 <br/>
 
 <p align="center">
-  <a href="https://updated-portfolio-nine-self.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/sriram-r-14s26d2019l">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:sriram14jeeva12@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Sriram-Dee&label=VIEWS&color=1F2328&style=for-the-badge" alt="Profile Views" />
+  <a href="https://updated-portfolio-nine-self.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sriram-r-14s26d2019l"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:sriram14jeeva12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Sriram-Dee&label=VIEWS&color=1F2328&style=for-the-badge" alt="Profile Views" />
 </p>
