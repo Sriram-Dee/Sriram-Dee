@@ -10,6 +10,8 @@
 
 I build fast, maintainable **React** interfaces and **MERN** web applications — turning complex product workflows, real-time WebSocket telemetry, and AI/RAG pipelines into clean, accessible user experiences. Over the past 3+ years at **HEPL**, I have shipped 4 production web applications end-to-end, earning the **2025 Rising Star Award** and achieving **35% faster** frontend performance through code splitting, lazy loading, and render optimization.
 
+I also build software with **Spec-Driven Development** using AI coding agents — leveraging **Claude**, **OpenCode**, and **Antigravity** alongside **MCP (Model Context Protocol)** integrations and **sub-agent orchestration** to plan, scaffold, verify, and ship full-stack applications reliably.
+
 <br/>
 
 <div align="center">
